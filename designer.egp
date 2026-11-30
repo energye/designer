@@ -4,6 +4,7 @@
   "package": "designer",
   "main": "main.go",
   "gui_render_framework": "WV",
+  "framework_version": "",
   "ui_forms": null,
   "active_ui_form": 0,
   "build_option": {
@@ -21,8 +22,8 @@
     "ui_gtk3": true,
     "output": "./build",
     "build_file_name": "designer",
-    "build_mode_debug": false,
-    "build_mode_release": true,
+    "build_mode_debug": true,
+    "build_mode_release": false,
     "build_cgo_enabled": true,
     "build_other_platform": false,
     "go_args": "",
@@ -97,7 +98,7 @@
       "manifest": {
         "compatibility_os": 0,
         "dpi": 0,
-        "run_level": 0,
+        "run_level": 2,
         "ui_access": false,
         "auto_elevate": false,
         "disable_theming": false,
